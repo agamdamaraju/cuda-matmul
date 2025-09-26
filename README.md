@@ -39,12 +39,12 @@ make -j
 - Naive CUDA time + correctness (allclose)
 - Tiled CUDA time + correctness (allclose)
 
-## Example
+## Example output
 ```bash
 Sizes: M=1024 K=1024 N=1024 tile=16
-CPU time: 3200.5 ms
-Naive CUDA time: 450.2 ms | allclose: true
-Tiled CUDA time: 118.7 ms | allclose: true
+CPU time: 3750.19 ms
+Naive CUDA time: 94.9064 ms | allclose: true
+Tiled CUDA time: 0.411589 ms | allclose: true
 ```
 
 ## Notes
