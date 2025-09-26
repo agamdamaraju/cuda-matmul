@@ -1,3 +1,0 @@
-/home/azureuser/divakar_projects/cuda_matmul_naive_tiled/build/CMakeFiles/cuda_matmul.dir
-/home/azureuser/divakar_projects/cuda_matmul_naive_tiled/build/CMakeFiles/edit_cache.dir
-/home/azureuser/divakar_projects/cuda_matmul_naive_tiled/build/CMakeFiles/rebuild_cache.dir
