@@ -1,0 +1,1 @@
+/usr/bin/nvcc -forward-unknown-to-host-compiler -Xcompiler=-fPIC -Wno-deprecated-gpu-targets -shared -dlink --options-file CMakeFiles/cuda_matmul.dir/deviceObjects1.rsp -o CMakeFiles/cuda_matmul.dir/cmake_device_link.o --options-file CMakeFiles/cuda_matmul.dir/deviceLinkLibs.rsp -L"/lib/x86_64-linux-gnu" -L"/usr/local/cuda/lib64"
